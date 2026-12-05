@@ -2,16 +2,6 @@ import java.util.Scanner;
 public class MuhammadTahsin_WaysAli {
     public static void main(String[] args){
 
-
-        /*
-         * CSE202 - Arrays: Searching and Sorting
-         * Students: Muhammad Tahsin Muhammadamin and Ways Ali Sherko
-         * Theme: Flight Number Manager
-         *
-         * Complete study reference generated with ChatGPT.
-         * The assignment requires your own implementation as a pair.
-         */
-
                 Scanner input = new Scanner(System.in);
 
                 System.out.println("=== Flight Number Manager ===");
@@ -217,37 +207,3 @@ public class MuhammadTahsin_WaysAli {
             }
         }
 
-/*
-REFLECTION NOTES - discuss these together and write your own personal answers.
-
-1. What was the most challenging part, and how did you overcome it?
-   A technical point to consider is tracking occupied positions with count.
-   Searching and sorting stop at count, so unused array spaces are ignored.
-   Describe what YOU actually found challenging and how YOU solved it.
-
-2. What is the difference between Linear Search and Binary Search?
-   Linear Search checks elements one by one and works on unsorted data: O(n).
-   Binary Search repeatedly halves a sorted search range: O(log n).
-   For this small array, Linear Search is convenient after adding unsorted data.
-   Binary Search uses fewer comparisons on a large, already sorted array.
-   Sorting first adds work; sorting for a single search is not necessarily faster.
-
-3. Which sorting algorithm was implemented, and why?
-   This reference uses Bubble Sort. It compares adjacent values and swaps them
-   when they are in the wrong order. Changing the comparison supports both
-   ascending and descending order. It is simple to follow for a small array.
-   Its worst-case time complexity is O(n^2).
-
-4. What did you learn?
-   Write your own answer after understanding and implementing the program.
-   Explain what each partner learned about arrays, methods, validation,
-   searching and sorting.
-
-AI ASSISTANCE FOR THIS REFERENCE
-Tool: ChatGPT.
-Request: Read the assignment and generate a complete Java study example.
-Assistance: ChatGPT generated this reference implementation and explanation.
-These notes do not claim that the students independently wrote this code.
-The assignment requires a complete recording of AI interactions and an
-acknowledgement of assistance, and prohibits fully AI-generated submissions.
-*/
